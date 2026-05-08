@@ -1,0 +1,124 @@
+:root {
+    --primary-color: #0D6EFD;
+    --secondary-color: #000000;
+    --light-color: #FFFFFF;
+}
+
+body {
+    font-family: 'Tajawal', 'Tahoma', 'Arial', sans-serif;
+    padding-top: 76px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.hero-slider .carousel-item {
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+}
+
+.category-badge {
+    margin: 8px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.category-badge:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.event-card {
+    transition: transform 0.3s;
+    margin-bottom: 20px;
+    height: 100%;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.event-img {
+    height: 200px;
+    object-fit: cover;
+}
+
+footer {
+    background-color: var(--light-color);
+    padding: 40px 0 20px;
+    margin-top: 40px;
+}
+
+.social-icons a {
+    font-size: 1.5rem;
+    margin: 0 10px;
+    color: var(--primary-color);
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: var(--primary-color);
+}
+
+.list-unstyled {
+    padding-right: 0 !important;
+}
+
+@media (max-width: 768px) {
+    .hero-slider .carousel-item {
+        height: 300px;
+    }
+
+    .category-badge {
+        font-size: 0.9rem;
+        padding: 8px 12px;
+    }
+}
+
+.text {
+    color: var(--primary-color) !important;
+}
+
+.bg-success {
+    background-color: var(--primary-color) !important;
+    color: #ffffff !important;
+}
+
+.badge.bg-success {
+    color: #ffffff !important;
+}
+
+.btn-success {
+    background-color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+    color: #ffffff !important;
+}
+
+.btn-outline-success {
+    color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+}
+
+.btn-outline-success:hover,
+.btn-outline-success:focus {
+    color: #ffffff !important;
+    background-color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+}
+
+.table-success {
+    background-color: var(--primary-color) !important;
+    color: #ffffff !important;
+}
+
+.alert-success {
+    background-color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+    color: #ffffff !important;
+}

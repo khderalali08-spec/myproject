@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <msta charset="UTF-8">
+        <msta nams="viewport" content="width=device-width, initial-scale=1.0">
+            <title>دليل الفعاليات الجامعة الافتراضية</title>
+            <!-- Bootstrap CSS -->
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+            <!-- Bootstrap Icons -->
+            <link rel="stylesheet"
+                href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+            <!-- Tajawal Font from Google Fonts -->
+            <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap"
+                rel="stylesheet">
+            <!-- Custom CSS -->
+            <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">فعاليات الجامعة الافتراضية</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="events.html">الفعاليات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">حول</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">اتصل بنا</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-5 mt-5">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col text-center">
+                    <h2>اتصل بنا</h2>
+                    <p class="lead">نرحب بتواصلك معنا لأي استفسار حول الفعاليات الجامعية أو أي اقتراح</p>
+                </div>
+            </div>
+
+            <div class="row justify-content-center mb-5">
+                <div class="col-md-8">
+                    <div id="alert-placeholder"></div>
+                    <form id="contactForm" novalidate>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">الاسم الكامل</label>
+                            <input type="text" class="form-control" id="name" required
+                                placeholder="يرجى إدخال الاسم الكامل">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">البريد الإلكتروني</label>
+                            <input type="email" class="form-control" id="email" required
+                                placeholder="يرجى إدخال البريد الإلكتروني">
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">الرسالة</label>
+                            <textarea class="form-control" id="message" rows="5" required
+                                placeholder="اكتب رسالتك هنا"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">إرسال</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="row text-center">
+                <div class="col">
+                    <h5>معلومات التواصل البديلة</h5>
+                    <p><i class="bi bi-envelope-fill ms-2"></i>events@university.edu.sy</p>
+                    <div class="social-icons">
+                        <a href="#" class="me-3"><i class="bi bi-facebook fs-4"></i></a>
+                        <a href="#" class="me-3"><i class="bi bi-twitter-x fs-4"></i></a>
+                        <a href="#" class="me-3"><i class="bi bi-instagram fs-4"></i></a>
+                        <a href="#"><i class="bi bi-linkedin fs-4"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-md-6 mb-4">
+                    <h5>فعاليات الجامعة الافتراضية</h5>
+                    <p>منصة للتعرف على الفعاليات الأكاديمية والطلابية داخل الحرم الجامعي. اكتشف
+                        الأحداث القادمة وساهم في مجتمعك الأكاديمي!</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 mb-4">
+                    <h5>اتصل بنا</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="bi bi-geo-alt ms-2"></i>الحرم الجامعي الرئيسي، دمشق، سورية</li>
+                        <li><i class="bi bi-telephone ms-2"></i><span style="direction: ltr; unicode-bidi: embed;">+963
+                                912 345 678</span></li>
+                        <li><i class="bi bi-envelope ms-2"></i>events@university.edu.sy</li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <div class="row text-center">
+                <p>&copy; 2026 فعاليات الجامعة الافتراضية. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
